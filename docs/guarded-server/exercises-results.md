@@ -19,4 +19,4 @@
 ## Notes
 - Exercise 6 uses the two additions to `guarded_server.py` (size limit GR-09 and `reject_proposal`). They were written with AI help and are logged in the AI Use Log.
 - All exercises behaved as expected under the fake LLM provider.
-- Full evidence screenshots are in the original PDF (pages 2–18).
+- Full evidence screenshots are in the original PDF (pages 2–20).
